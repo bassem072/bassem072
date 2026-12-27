@@ -52,7 +52,6 @@ I use AI agents as part of a controlled engineering workflow, not as a substitut
 
 - **Travolic AI** — AI-powered travel assistant shipped end to end, including architecture, implementation and EKS deployment.
 - **Epouro** — multi-tenant B2B SaaS featuring subscription lifecycle, referral workflows, geographic zoning, and secure APIs.
-- **Independent healthcare SaaS (pre-launch)** — clinic workflow and patient-facing product engineering, bilingual interfaces, secure tenant isolation, and synthetic-data quality gates.
 
 ## Public engineering projects
 
